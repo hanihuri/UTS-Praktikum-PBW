@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hani Huriyah Ahmad</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#" class="logo">HHA</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+      <nav class="nav" id="navMenu">
+        <a href="#biodata">Biodata</a>
+        <a href="#hobi">Hobi</a>
+        <a href="#minat">Interest & Skills</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#Project">Project</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <p class="eyebrow">WEBSITE PRIBADI</p>
+          <h1>
+            Halo! Saya,<br />
+            <span>Hani Huriyah Ahmad</span>
+          </h1>
+          <p class="hero-description">
+            Saya adalah seorang mahasiswa semester 4 jurusan Informatika di Universitas Syiah Kuala.
+          </p>
+        </div>
+
+        <div class="hero-image">
+          <img src="gambar/profile.jpg" alt="Foto profil" />
+        </div>
+
+      </div>
+    </section>
+
+    <!-- BIODATA -->
+    <section id="biodata" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">BIODATA</p>
+          <h2>Informasi singkat tentang diri saya</h2>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <h3>Nama Lengkap</h3>
+            <p>Hani Huriyah Ahmad</p>
+          </article>
+
+          <article class="info-card">
+            <h3>Tempat, Tanggal Lahir</h3>
+            <p>Banda Aceh, dd-mm-yy</p>
+          </article>
+
+          <article class="info-card">
+            <h3>Alamat</h3>
+            <p>Banda Aceh</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBI -->
+    <section id="hobi" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">HOBI</p>
+          <h2>Hal-hal yang saya sukai</h2>
+        </div>
+
+        <div class="hobby-cards">
+          <article class="hobby-card">
+            <h3>Mendengarkan Musik</h3>
+            <p>Lagu yang saat ini saya putar terus-menerus:</p>
+
+            <div class="hobby-gallery">
+              <img src="gambar/musik1.jpg" alt="Musik favorit 1">
+              <img src="gambar/musik2.jpg" alt="Musik favorit 2">
+              <img src="gambar/musik3.jpg" alt="Musik favorit 3">
+            </div>
+          </article>
+
+          <article class="hobby-card">
+            <h3>Membaca Komik Digital</h3>
+            <p>Webtoon yang terkesan untuk saya:</p>
+
+            <div class="hobby-gallery">
+              <img src="gambar/komik1.jpg" alt="Komik digital 1">
+              <img src="gambar/komik2.jpg" alt="Komik digital 2">
+              <img src="gambar/komik3.jpg" alt="Komik digital 3">
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="minat" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">INTERESTS & SKILLS</p>
+          <h2>Hal yang saya tertarik pelajari</h2>
+        </div>
+
+        <div class="skills-list">
+          <span>Figma (UI/UX)</span>
+          <span>HTML, CSS, JavaScript</span>
+          <span>SQL & Database</span>
+          <span>Data Communication</span>
+          <span>PHP (Basic)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section alt-bg">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">GALLERY</p>
+          <h2>Kumpulan foto favorit saya</h2>
+        </div>
+
+        <div class="gallery-grid">
+          <img src="gambar/gallery1.jpg" alt="Gallery 1" />
+          <img src="gambar/gallery2.jpg" alt="Gallery 2" />
+          <img src="gambar/gallery3.jpg" alt="Gallery 3" />
+          <img src="gambar/gallery4.jpg" alt="Gallery 4" />
+          <img src="gambar/gallery5.jpg" alt="Gallery 5" />
+          <img src="gambar/gallery6.jpg" alt="Gallery 6" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section id="Project" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">PROJECT</p>
+          <h2>Project yang pernah saya kerjakan</h2>
+          <p class="section-desc">
+            Beberapa project yang saya buat selama belajar dan mengembangkan kemampuan di bidang teknologi.
+          </p>
+        </div>
+
+        <div class="project-slider-wrapper">
+          <button class="project-nav prev">←</button>
+
+          <div class="project-slider" id="projectSlider">
+
+            <div class="project-card">
+              <h3>Fitnesia</h3>
+              <p>Aplikasi olahraga berbasis budaya yang menggabungkan kebugaran dan unsur budaya.</p>
+              <a href="https://www.figma.com/proto/lyyGaZBhLEHZXhkVv84Cbj/Fitnesia" target="_blank">Lihat Figma</a>
+            </div>
+
+            <div class="project-card">
+              <h3>Sistem Antrean Bank</h3>
+              <p>Program berbasis bahasa C untuk mengelola antrean nasabah.</p>
+              <a href="https://github.com/Urfaan1/Project-SDA-Sistem-Antrean-Bank" target="_blank">Lihat GitHub</a>
+            </div>
+
+            <div class="project-card">
+              <h3>SIMAPAN</h3>
+              <p>Sistem informasi pengelolaan data pasien.</p>
+              <a href="https://github.com/yogiwanda/kelompok_1_UAS" target="_blank">Lihat GitHub</a>
+            </div>
+
+            <div class="project-card">
+              <h3>Project LAB</h3>
+              <p>Program laboratorium dengan login CLA dan pengolahan lirik.</p>
+              <a href="https://github.com/firaamdhni/PROJECT-LAB-TIM-6" target="_blank">Lihat GitHub</a>
+            </div>
+
+            <div class="project-card">
+              <h3>Fresh Fruit</h3>
+              <p>Sistem perbelanjaan online berbasis Java GUI (Swing).</p>
+              <a href="https://github.com/hanihuri/TIM-7_UAS-PRAK.-PBO" target="_blank">Lihat GitHub</a>
+            </div>
+
+          </div>
+
+          <button class="project-nav next">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="section-label">CONTACT</p>
+          <h2>Hubungi Saya</h2>
+          <p class="section-desc">Silakan hubungi saya melalui platform berikut.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="mailto:huriyah24@mhs.usk.ac.id" class="contact-card">
+            <h3>Email</h3>
+            <p>huriyah24@mhs.usk.ac.id</p>
+          </a>
+
+          <a href="https://github.com/hanihuri" target="_blank" class="contact-card">
+            <h3>GitHub</h3>
+            <p>github.com/hanihuri</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2026 Hani Huriyah Ahmad. All rights reserved.</p>
+      <p>Dibuat dengan HTML, CSS, dan JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
